@@ -1,0 +1,29 @@
+<svg width="480" height="480" viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="peachGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FCE7E7" stop-opacity="0.95" />
+      <stop offset="70%" stop-color="#FBD6D1" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#F8C2B9" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="480" height="480" fill="url(#peachGlow)" />
+  <g fill="none" stroke="#F2A490" stroke-width="1.4" opacity="0.75">
+    <circle cx="240" cy="240" r="180" />
+    <circle cx="240" cy="240" r="150" stroke-dasharray="6 8" />
+    <circle cx="240" cy="240" r="120" />
+    <circle cx="240" cy="240" r="90" stroke-dasharray="4 6" />
+    <circle cx="240" cy="240" r="60" />
+  </g>
+  <g fill="none" stroke="#F47952" stroke-width="1.2" opacity="0.6">
+    <path d="M240 110c22 18 38 47 38 80s-16 62-38 80c-22-18-38-47-38-80s16-62 38-80z" />
+    <path d="M110 240c18-22 47-38 80-38s62 16 80 38c-18 22-47 38-80 38s-62-16-80-38z" />
+    <path d="M240 370c-22-18-38-47-38-80s16-62 38-80c22 18 38 47 38 80s-16 62-38 80z" />
+    <path d="M370 240c-18 22-47 38-80 38s-62-16-80-38c18-22 47-38 80-38s62 16 80 38z" />
+  </g>
+  <g fill="#F8C2B9" opacity="0.6">
+    <circle cx="240" cy="60" r="6" />
+    <circle cx="420" cy="240" r="6" />
+    <circle cx="240" cy="420" r="6" />
+    <circle cx="60" cy="240" r="6" />
+  </g>
+</svg>
